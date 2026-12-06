@@ -75,7 +75,7 @@ LIBRO_PAGINE = 253
 LIBRO_FORMATI = [
     # (bookFormat schema.org, nome, prezzo in euro, link Amazon)
     ("https://schema.org/EBook", "Kindle", "4.90", "https://www.amazon.it/dp/B0HRQB1452"),
-    ("https://schema.org/Paperback", "Cartaceo, copertina flessibile", "12.00", "https://www.amazon.it/dp/B0HRFZ3QNH"),
+    ("https://schema.org/Paperback", "Cartaceo, copertina flessibile", "12.00", "https://www.amazon.it/dp/B0HRQF2YQ9"),
 ]
 
 INIZIO = "  <!-- build: generato da tools/build.py -->"
