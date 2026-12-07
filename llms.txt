@@ -36,6 +36,8 @@ per la lettura automatica.
 - [L’Italia innova, ma per crescere realmente serve sviluppare nuova tecnologia](https://crescitazero.it/articoli/10-crescitazero.md): Le imprese italiane innovano migliorando prodotti e processi, ma investono poco per sviluppare tecnologie completamente nuove.
 - [Il paradosso italiano delle imprese più produttive](https://crescitazero.it/articoli/11-crescitazero.md): Oggi il 5 per cento delle imprese più produttive in Italia genera quasi un terzo della crescita della produttività e concentra circa il 40 per cento degli investimenti.
 - [Perché l’Italia rischia di perdere anche la rivoluzione dell’intelligenza artificiale](https://crescitazero.it/articoli/12-crescitazero.md): Negli anni Novanta le imprese italiane non si sono riorganizzate intorno a internet.
+- [Perché in Italia è così difficile fallire e ripartire](https://crescitazero.it/articoli/13-crescitazero.md): In Italia proteggiamo il posto e non la persona: così le imprese rischiano poco e chi perde il lavoro paga più che altrove.
+- [Perché le startup sono essenziali per tornare a crescere](https://crescitazero.it/articoli/14-crescitazero.md): La produttività di un Paese cresce soprattutto quando lavoratori e capitale si spostano verso imprese nuove e più efficienti.
 
 ## Dati e formati
 

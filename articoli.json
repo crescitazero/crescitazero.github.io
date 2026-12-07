@@ -41,6 +41,77 @@
   },
   "articles": [
     {
+      "slug": "14-crescitazero",
+      "title": "Perché le startup sono essenziali per tornare a crescere",
+      "description": "La produttività di un Paese cresce soprattutto quando lavoratori e capitale si spostano verso imprese nuove e più efficienti. Poche startup innovative europee diventano grandi.",
+      "kicker": "Approfondimento",
+      "date": "2026-12-07",
+      "authors": [
+        {
+          "name": "Lorenzo Ruffino",
+          "url": "https://www.lorenzoruffino.it/"
+        },
+        {
+          "name": "Elia Bidut",
+          "url": "https://lavoroinfatti.substack.com/"
+        }
+      ],
+      "url": "https://crescitazero.it/articoli/14-crescitazero.html",
+      "url_md": "https://crescitazero.it/articoli/14-crescitazero.md",
+      "image": "https://crescitazero.it/assets/social/14-crescitazero.png",
+      "reading_minutes": 13,
+      "word_count": 2638,
+      "charts": []
+    },
+    {
+      "slug": "13-crescitazero",
+      "title": "Perché in Italia è così difficile fallire e ripartire",
+      "description": "In Italia proteggiamo il posto e non la persona: così le imprese rischiano poco e chi perde il lavoro paga più che altrove.",
+      "kicker": "Approfondimento",
+      "date": "2026-11-23",
+      "authors": [
+        {
+          "name": "Lorenzo Ruffino",
+          "url": "https://www.lorenzoruffino.it/"
+        },
+        {
+          "name": "Elia Bidut",
+          "url": "https://lavoroinfatti.substack.com/"
+        }
+      ],
+      "url": "https://crescitazero.it/articoli/13-crescitazero.html",
+      "url_md": "https://crescitazero.it/articoli/13-crescitazero.md",
+      "image": "https://crescitazero.it/assets/social/13-crescitazero.png",
+      "reading_minutes": 21,
+      "word_count": 4199,
+      "charts": [
+        {
+          "id": "NpcwN",
+          "version": "2",
+          "title": "In Italia ristrutturare un’impresa costa molto più che nel Nord Europa",
+          "source": "Coste e Coatanlem, Institute for European Policymaking (Università Bocconi), working paper, novembre 2025",
+          "url": "https://datawrapper.dwcdn.net/NpcwN/2/",
+          "csv_url": "https://datawrapper.dwcdn.net/NpcwN/2/dataset.csv"
+        },
+        {
+          "id": "t5In3",
+          "version": "1",
+          "title": "L’Italia è il paese che spende meno per i centri per l’impiego",
+          "source": "OCSE, Labour Market Programmes database",
+          "url": "https://datawrapper.dwcdn.net/t5In3/1/",
+          "csv_url": "https://datawrapper.dwcdn.net/t5In3/1/dataset.csv"
+        },
+        {
+          "id": "mjaHl",
+          "version": "1",
+          "title": "In Italia solo un disoccupato su quattro trova lavoro entro tre mesi",
+          "source": "Eurostat, transizioni nel mercato del lavoro (lfsi_long_a)",
+          "url": "https://datawrapper.dwcdn.net/mjaHl/1/",
+          "csv_url": "https://datawrapper.dwcdn.net/mjaHl/1/dataset.csv"
+        }
+      ]
+    },
+    {
       "slug": "12-crescitazero",
       "title": "Perché l’Italia rischia di perdere anche la rivoluzione dell’intelligenza artificiale",
       "description": "Negli anni Novanta le imprese italiane non si sono riorganizzate intorno a internet. Con l’intelligenza artificiale il rischio è lo stesso, ma è anche un’occasione per recuperare il ritardo.",

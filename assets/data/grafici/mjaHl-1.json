@@ -1,0 +1,54 @@
+{
+  "id": "mjaHl",
+  "version": "1",
+  "url": "https://datawrapper.dwcdn.net/mjaHl/1/",
+  "title": "In Italia solo un disoccupato su quattro trova lavoro entro tre mesi",
+  "intro": "Quota di disoccupati che hanno un lavoro nel trimestre successivo, in percentuale, 2024",
+  "notes": "",
+  "source_name": "Eurostat, transizioni nel mercato del lavoro (lfsi_long_a)",
+  "source_url": "",
+  "byline": "",
+  "type": "d3-bars",
+  "data": [
+    [
+      "Paese",
+      "Disoccupati occupati dopo un trimestre (%)"
+    ],
+    [
+      "Danimarca",
+      "61.3"
+    ],
+    [
+      "Paesi Bassi",
+      "58.4"
+    ],
+    [
+      "Germania",
+      "46.0"
+    ],
+    [
+      "Austria",
+      "45.7"
+    ],
+    [
+      "Francia",
+      "41.3"
+    ],
+    [
+      "Ue a 27",
+      "36.8"
+    ],
+    [
+      "Spagna",
+      "36.3"
+    ],
+    [
+      "Svezia",
+      "34.1"
+    ],
+    [
+      "Italia",
+      "26.7"
+    ]
+  ]
+}

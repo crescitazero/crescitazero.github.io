@@ -1,0 +1,74 @@
+{
+  "id": "t5In3",
+  "version": "1",
+  "url": "https://datawrapper.dwcdn.net/t5In3/1/",
+  "title": "L’Italia è il paese che spende meno per i centri per l’impiego",
+  "intro": "Spesa pubblica per il mercato del lavoro in percentuale del PIL, divisa tra servizi per l’impiego, misure attive e sostegno al reddito dei disoccupati, 2024",
+  "notes": "Il sostegno al reddito comprende anche la cassa integrazione. Una parte delle misure attive danesi finanzia posti per persone con capacità lavorativa ridotta.",
+  "source_name": "OCSE, Labour Market Programmes database",
+  "source_url": "",
+  "byline": "",
+  "type": "d3-bars-stacked",
+  "data": [
+    [
+      "Paese",
+      "Servizi per l'impiego",
+      "Misure attive",
+      "Sostegno al reddito"
+    ],
+    [
+      "Francia",
+      "0.24",
+      "0.50",
+      "1.71"
+    ],
+    [
+      "Danimarca",
+      "0.34",
+      "1.21",
+      "0.70"
+    ],
+    [
+      "Spagna",
+      "0.13",
+      "0.51",
+      "1.44"
+    ],
+    [
+      "Austria",
+      "0.21",
+      "0.63",
+      "1.06"
+    ],
+    [
+      "Italia",
+      "0.06",
+      "0.48",
+      "1.04"
+    ],
+    [
+      "Germania",
+      "0.30",
+      "0.23",
+      "0.89"
+    ],
+    [
+      "Paesi Bassi",
+      "0.12",
+      "0.38",
+      "0.90"
+    ],
+    [
+      "Svezia",
+      "0.35",
+      "0.53",
+      "0.36"
+    ],
+    [
+      "Media OCSE",
+      "0.10",
+      "0.28",
+      "0.55"
+    ]
+  ]
+}

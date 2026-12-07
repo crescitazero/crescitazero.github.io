@@ -2,13 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://crescitazero.it/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://crescitazero.it/libro</loc>
   </url>
   <url>
     <loc>https://crescitazero.it/note</loc>
+  </url>
+  <url>
+    <loc>https://crescitazero.it/articoli/14-crescitazero.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://crescitazero.it/articoli/13-crescitazero.html</loc>
+    <lastmod>2026-11-23</lastmod>
   </url>
   <url>
     <loc>https://crescitazero.it/articoli/12-crescitazero.html</loc>
