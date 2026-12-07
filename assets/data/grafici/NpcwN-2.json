@@ -1,0 +1,58 @@
+{
+  "id": "NpcwN",
+  "version": "2",
+  "url": "https://datawrapper.dwcdn.net/NpcwN/2/",
+  "title": "In Italia ristrutturare un’impresa costa molto più che nel Nord Europa",
+  "intro": "Costo medio per ogni lavoratore uscito nei piani di ristrutturazione delle società quotate, in mesi di stipendio lordo, 2015-2024",
+  "notes": "",
+  "source_name": "Coste e Coatanlem, Institute for European Policymaking (Università Bocconi), working paper, novembre 2025",
+  "source_url": "",
+  "byline": "",
+  "type": "d3-bars",
+  "data": [
+    [
+      "Paese",
+      "Mesi di salario lordo per lavoratore uscito"
+    ],
+    [
+      "Spagna",
+      "63.0"
+    ],
+    [
+      "Italia",
+      "52.0"
+    ],
+    [
+      "Francia",
+      "38.0"
+    ],
+    [
+      "Germania",
+      "31.0"
+    ],
+    [
+      "Paesi Bassi",
+      "31.0"
+    ],
+    [
+      "Regno Unito",
+      "18.0"
+    ],
+    [
+      "Svezia",
+      "10.0"
+    ],
+    [
+      "Stati Uniti",
+      "7.0"
+    ],
+    [
+      "Danimarca",
+      "3.3"
+    ],
+    [
+      "Svizzera",
+      "2.5"
+    ]
+  ]
+}
